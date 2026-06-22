@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mini Program Compatibility"
+  short_description: "WeChat Mini Program font and layout compatibility rules."
+  default_prompt: "Apply mini program compatibility rules to this WXML/WXSS/UI task."
